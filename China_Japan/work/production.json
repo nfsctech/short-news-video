@@ -1,0 +1,94 @@
+{
+  "headline": "China denies Wang Yi-Japan talks in Manila",
+  "handle": "@DailyNews",
+  "story": "Chinese state media (CGTN) say FM Wang Yi did NOT meet/talk with Japan FM Motegi during Manila ASEAN meetings 22 Jul 2026, refuting Motegi claim of brief contact; China MOFA spox Lin Jian said no meeting arranged; amid Taiwan (Takaichi remarks) + South China Sea tensions. Source: Zaobao. Wang Yi + ASEAN photos are Reuters via source article, rights unverified.",
+  "voiceover_script": "Chinese state media say Foreign Minister Wang Yi did not meet Japan's foreign minister in Manila, contradicting Tokyo's account. Japan's Toshimitsu Motegi had told reporters the two held a brief exchange at the ASEAN meetings. But China's broadcaster CGTN said no conversation took place, and Beijing's foreign ministry said no talks were scheduled. The dispute comes amid strained ties over Taiwan and the South China Sea.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/China_Japan/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/China_Japan/work/assets/wangyi.jpg",
+      "source": "https://www.zaobao.com.sg/news/china/story20260726-9421465",
+      "license": "Unverified (source article)",
+      "attribution": "",
+      "provider": "zaobao.com.sg (Reuters)",
+      "rights_verified": false,
+      "duration": 4.959,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/China_Japan/work/assets/japan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Courtesy_Call_on_State_Minister_for_Foreign_Affairs_KUN.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Ministry of Foreign Affairs of Japan",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 4.959,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/China_Japan/work/assets/asean.jpg",
+      "source": "https://www.zaobao.com.sg/news/china/story20260726-9421465",
+      "license": "Unverified (source article)",
+      "attribution": "",
+      "provider": "zaobao.com.sg (Reuters)",
+      "rights_verified": false,
+      "duration": 4.959,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/China_Japan/work/assets/wangyi2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Karin_Kneissl_and_Wang_Yi_01.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Austrian Foreign Ministry",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 4.959,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/China_Japan/work/assets/scsmap.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1947_South_China_Sea_Islands_Map.jpg",
+      "license": "CC0",
+      "attribution": "ROC Ministry of the Interior",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 4.959,
+      "kenburns": "in",
+      "transition": "fade"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "China denies Wang Yi-Japan talks in Manila",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/China_Japan/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/China_Japan/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/China_Japan/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, tense)",
+    "bgm_license": "N/A",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/China_Japan/work/subs.srt",
+  "burn_credits": true
+}

@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:03,857
+A new report from the Tech Transparency
+Project alleges that GatherOne,
+
+2
+00:00:03,857 --> 00:00:06,312
+one of Meta's advertising partners in China,
+
+3
+00:00:06,312 --> 00:00:11,221
+placed around seven thousand six hundred
+Facebook and Instagram ads for AI 'nudify' apps
+
+4
+00:00:11,221 --> 00:00:12,624
+between April and June,
+
+5
+00:00:12,624 --> 00:00:14,377
+despite Meta's policies banning them.
+
+6
+00:00:14,377 --> 00:00:17,884
+Users flagged one app for potentially
+illegal material involving minors.
+
+7
+00:00:17,884 --> 00:00:21,391
+Meta says it removed the ads and banned the
+advertiser.
+
+8
+00:00:21,391 --> 00:00:25,248
+Though blocked in China, Meta still earns
+billions from Chinese advertisers.

@@ -1,0 +1,18 @@
+{
+  "_comment": "Persistent brand + standing production preferences. The orchestrator loads these automatically so the user never re-supplies them. To override per-run, pass the matching CLI flag.",
+  "handle": "@DailyNews",
+  "logo": "brand/logo.png",
+  "accent": "0xE60023",
+  "outro_accent": "0xFF1E1E",
+  "voice": "en-US-AndrewNeural",
+  "provider": "edge",
+  "rate": 190,
+  "music_mood": "tense",
+  "music_fadeout": 2.5,
+  "burn_credits": true,
+  "karaoke": true,
+  "animated_outro": true,
+  "outro": "brand/outro.mp4",
+  "min_photos": 5,
+  "prefer_source_photos": true
+}

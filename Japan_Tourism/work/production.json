@@ -1,0 +1,86 @@
+{
+  "headline": "Japan tourism hits record as China visits fall",
+  "handle": "@DailyNews",
+  "story": "Chinese arrivals to Japan -56.4% H1 2026; foreign tourist spending record 4.85T yen; Taiwan/Korea/Europe/US filled gap; US overtook China as top spenders. (Japan govt tourism data)",
+  "voiceover_script": "Chinese visitor arrivals to Japan plunged 56.4 percent in the first half of 2026, according to Japanese government data. Yet total foreign tourist spending hit a record 4.85 trillion yen. Higher-spending travelers from Taiwan, South Korea, Europe, and the United States filled the gap, and American visitors overtook Chinese tourists as the top spenders. It shows how quickly open markets adapt when one source pulls back.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/assets/File_Hachiko_crossing_Shibuya_Tokyo_2574663464_jpg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hachiko_crossing_Shibuya_Tokyo_2574663464.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "KimonBerlin",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "title": "File:Hachiko crossing Shibuya Tokyo 2574663464.jpg",
+      "duration": 6.59,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/assets/File_Five-storied_Pagoda_at_Senso-ji_201709_jpg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Five-storied_Pagoda_at_Senso-ji_201709.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Tak1701d",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "title": "File:Five-storied Pagoda at Senso-ji 201709.jpg",
+      "duration": 6.59,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/assets/ginza.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Illuminated_street_corner_at_blue_hour_-_facade_of_the_building_Fujiya_in_Ginza_Chuo-ku_Tokyo_Japan.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Basile Morin",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "title": "File:Illuminated street corner at blue hour - facade of the building Fujiya in Ginza Chuo-ku Tokyo Japan.jpg",
+      "duration": 6.59,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/assets/File_Sakura_tourists_in_Shirakawa-suji_Kyoto_2016_jpg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sakura_tourists_in_Shirakawa-suji_Kyoto_2016.jpg",
+      "license": "CC0",
+      "attribution": "DimiTalen",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "title": "File:Sakura tourists in Shirakawa-suji Kyoto 2016.jpg",
+      "duration": 6.59,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "Japan tourism hits record as China visits fall",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, calm)",
+    "bgm_license": "N/A (generated, no third-party rights)",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/Japan_Tourism/work/subs.srt",
+  "burn_credits": true
+}

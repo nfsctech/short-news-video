@@ -1,0 +1,94 @@
+{
+  "headline": "Report: Meta partner ran ads for China 'nudify' apps",
+  "handle": "@DailyNews",
+  "story": "Tech Transparency Project report alleges GatherOne (Meta ad partner in China) placed ~7,600 FB/IG ads for China-linked AI nudify apps Apr-Jun despite Meta policy; one app flagged by users for potential CSAM; Meta says removed ads, banned advertiser, warns termination+penalties. Meta blocked in China but earns >$10B/yr from Chinese advertisers.",
+  "voiceover_script": "A new report from the Tech Transparency Project alleges that GatherOne, one of Meta's advertising partners in China, placed around seven thousand six hundred Facebook and Instagram ads for AI 'nudify' apps between April and June, despite Meta's policies banning them. Users flagged one app for potentially illegal material involving minors. Meta says it removed the ads and banned the advertiser. Though blocked in China, Meta still earns billions from Chinese advertisers.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/assets/facebook.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Facebook_App_on_Mobile_Phone_(46848249812).jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Tony Webster",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.55,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/assets/instagram.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Instagram_app_icon_on_smartphone_screen_perspective.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Yuri Samoilov",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.55,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/assets/ai.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Business_and_technology_concept_hand_holding_smartphone.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Jernej Furman",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.55,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/assets/beijing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_CBD_Skyline_20190104160952.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "N509FZ",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.55,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/assets/metahq.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+      "license": "CC BY-SA 4.0",
+      "attribution": "InvadingInvader",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.55,
+      "kenburns": "in",
+      "transition": "fade"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "Report: Meta partner ran ads for China 'nudify' apps",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, tense)",
+    "bgm_license": "N/A",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/Meta_Ads/work/subs.srt",
+  "burn_credits": true
+}

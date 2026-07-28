@@ -1,0 +1,82 @@
+{
+  "headline": "China fires water cannons at Philippine ships",
+  "handle": "@DailyNews",
+  "story": "CCG water-cannoned PH vessels 2nd straight day near Scarborough Shoal (7m), July 24 2026; PCG BRP Datu Paduhinog cut off in PH EEZ delivering fuel subsidies; Beijing claims standard measures; 2016 Hague PCA rejected China claims; US SoS Rubio reaffirmed defense of Manila.",
+  "voiceover_script": "A Chinese Coast Guard ship fired water cannons at Philippine vessels for a second straight day near Scarborough Shoal, coming within seven meters of a fisheries boat. The Philippine Coast Guard said its ship was cut off inside the country's exclusive economic zone while delivering fuel to fishermen. Beijing calls it a standard response to illegal intrusion, but a 2016 Hague ruling rejected China's claims. Washington has reaffirmed its defense of Manila.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/assets/ccg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:China_Coast_Guard_Cutter_Nanyu_3104_20250811.jpg",
+      "license": "Public domain",
+      "attribution": "Philippine Coast Guard",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 6.434,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/assets/pcg.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BRP_Teresa_Magbanua_MRRV-9701_Arrival_01.jpg",
+      "license": "Public domain",
+      "attribution": "Philippine Coast Guard",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 6.434,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/assets/shoal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS045-E-77330_-_View_of_Scarborough_Shoal.jpg",
+      "license": "Public domain",
+      "attribution": "NASA Johnson Space Center",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 6.434,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/assets/hague.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "attribution": "Thomas Wolf, www.foto-tw.de",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 6.434,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "China fires water cannons at Philippine ships",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, tense)",
+    "bgm_license": "N/A (generated, no third-party rights)",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/Scarborough_Shoal/work/subs.srt",
+  "burn_credits": true
+}

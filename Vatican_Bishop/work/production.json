@@ -1,0 +1,94 @@
+{
+  "headline": "China-backed bishop ordained under Vatican deal",
+  "handle": "@DailyNews",
+  "story": "Joseph Chang Yanfeng ordained bishop of Chifeng 22 Jul 2026 under Vatican-Beijing deal; CCP advanced him; Pope Leo XIV approved 15 Jun; critics call it rubber-stamping; Chang pledged China ethnic-unity law; religious-freedom concerns. NOTE: bishop + Pope Francis photos are user-supplied, rights unverified.",
+  "voiceover_script": "On July 22nd, Joseph Chang Yanfeng was ordained Catholic bishop of Chifeng, filling a seat empty for nearly twenty years. Under the Vatican-Beijing agreement, Chinese authorities put him forward, and Pope Leo the Fourteenth approved the appointment in June. Critics call it the Vatican rubber-stamping Beijing's choice. Before his ordination, Chang pledged to align his diocese with China's ethnic-unity law, deepening concerns that Communist Party loyalty is outweighing religious freedom.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/assets/bishop.jpg",
+      "source": "user-supplied (provided by user)",
+      "license": "Unverified",
+      "attribution": "",
+      "provider": "user-supplied",
+      "rights_verified": false,
+      "duration": 5.593,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/assets/pope_francis_china.jpg",
+      "source": "user-supplied (provided by user)",
+      "license": "Unverified",
+      "attribution": "",
+      "provider": "user-supplied",
+      "rights_verified": false,
+      "duration": 5.593,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/assets/pope.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_1.png",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Edgar Beltran / The Pillar",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.593,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/assets/xishiku.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Saviour_Beijing.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Zheng Zhou",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.593,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/assets/vatican.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Basilica_Sancti_Petri_blue_hour.jpg",
+      "license": "CC0",
+      "attribution": "Jebulon",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.593,
+      "kenburns": "in",
+      "transition": "fade"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "China-backed bishop ordained under Vatican deal",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, tense)",
+    "bgm_license": "N/A (generated, no third-party rights)",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/Vatican_Bishop/work/subs.srt",
+  "burn_credits": true
+}

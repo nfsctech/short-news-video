@@ -1,0 +1,94 @@
+{
+  "headline": "LG Display engineers jailed for China tech leak",
+  "handle": "@DailyNews",
+  "story": "3 ex-LG Display engineers sentenced up to 5yrs for leaking trade secrets to Chinese competitor; Seoul Central District Court; 2 veterans photographed Guangzhou plant blueprints 2021; passed yield-rate/defect data after joining Chinese firm; court cited national economic security. Source RFI (photo not retrievable - site blocked).",
+  "voiceover_script": "Three former LG Display engineers have been sentenced to up to five years in prison for leaking trade secrets to a Chinese competitor. A Seoul court found two veteran employees secretly photographed blueprints of LG's Guangzhou plant in 2021, then kept passing confidential data on yield rates and defect fixes after joining a Chinese firm. The court warned the theft threatened South Korea's economic security, gutting years of research.",
+  "output_path": "/Users/ava/Claude AI/Short News Video/LG_Display/deliverables/final.mp4",
+  "scenes": [
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/LG_Display/work/assets/lgoled.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LG_55_3D_OLED_TV_2.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "LG Electronics",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.132,
+      "kenburns": "in"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/LG_Display/work/assets/wafer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Peellden",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.132,
+      "kenburns": "out",
+      "transition": "slideleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/LG_Display/work/assets/cleanroom.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Leak_Detection_Machine.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "Intel Free Press",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.132,
+      "kenburns": "in",
+      "transition": "dissolve"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/LG_Display/work/assets/guangzhou.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:City_Skyline_Shot_on_Xinhua_Kuaisulu_Guangzhou.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "YikyuenG",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.132,
+      "kenburns": "out",
+      "transition": "smoothleft"
+    },
+    {
+      "type": "image",
+      "path": "/Users/ava/Claude AI/Short News Video/LG_Display/work/assets/justice.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Justice_statue.jpg",
+      "license": "CC BY 4.0",
+      "attribution": "Michal Manas",
+      "provider": "Wikimedia Commons",
+      "rights_verified": true,
+      "duration": 5.132,
+      "kenburns": "in",
+      "transition": "fade"
+    },
+    {
+      "type": "outro",
+      "path": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/outro.mp4",
+      "duration": 3.0,
+      "transition": "fade",
+      "source": "self-produced (animated outro)",
+      "license": "N/A",
+      "provider": "self-produced",
+      "rights_verified": true
+    }
+  ],
+  "chyron": {
+    "headline": "LG Display engineers jailed for China tech leak",
+    "logo": "/Users/ava/Claude AI/Short News Video/news-motion-video/brand/logo.png",
+    "accent_color": "0xE60023"
+  },
+  "audio": {
+    "voice": "/Users/ava/Claude AI/Short News Video/LG_Display/work/voice.m4a",
+    "timing": "/Users/ava/Claude AI/Short News Video/LG_Display/work/voice.m4a.timing.json",
+    "bgm": "/Users/ava/Claude AI/Short News Video/LG_Display/work/bed.m4a",
+    "bgm_source": "self-produced (synthesized ambient bed, tense)",
+    "bgm_license": "N/A (generated)",
+    "tts_provider": "edge-tts",
+    "tts_voice": "en-US-AndrewNeural"
+  },
+  "subtitle_file": "/Users/ava/Claude AI/Short News Video/LG_Display/work/subs.srt",
+  "burn_credits": true
+}
